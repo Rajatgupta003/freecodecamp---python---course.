@@ -14,5 +14,6 @@ A collection of practice projects, workshops and labs completed during the freeC
 10. Employee Profile Validator
 11. PIN Extractor
 12. Number Pattern Generator
+13. User Configuration Manager
     
    
